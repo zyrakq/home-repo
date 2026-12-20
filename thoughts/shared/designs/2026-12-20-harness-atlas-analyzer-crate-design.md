@@ -1,7 +1,7 @@
 ---
 date: 2026-12-20
 topic: "harness-atlas analyzer crate: platform-agnostic plugin-analysis core + declarative opencode templates"
-status: draft
+status: validated
 ---
 
 # Analyzer Crate: Plugin-Analysis Core + Declarative Platform Templates
